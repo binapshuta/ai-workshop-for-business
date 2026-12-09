@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מחשבון שעות: כמה זמן הצוות שלכם יכול לחסוך עם AI | סדנת AI לעסקים, בינה פשוטה</title>
+<meta name="description" content="מחשבון קטן למנהלים לפני סדנת AI לעסקים ולארגונים: כמה שעות בחודש הצוות מבזבז על משימות שחוזרות, וכמה אפשר לפנות עם הטמעת AI.">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:640px;margin:0 auto;padding:32px 18px;background:#fafaf7;color:#1a1a1a;line-height:1.6}
+h1{font-size:1.6rem;line-height:1.3}label{display:block;margin:16px 0 4px;font-weight:600}
+input{width:100%;padding:10px;font-size:1rem;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+.out{margin-top:24px;padding:18px;background:#fff;border:2px solid #f97316;border-radius:12px;font-size:1.15rem}
+.big{font-size:2rem;font-weight:800;color:#c2410c}a{color:#c2410c}
+.btn{display:inline-block;background:#f97316;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;margin-top:12px}
+small{color:#555}
+</style></head><body>
+<h1>כמה זמן הצוות שלכם יכול לחסוך עם AI?</h1>
+<p>מחשבון קטן למנהלים לפני סדנת AI לעסקים. ממלאים שלושה מספרים ומקבלים הערכה גסה. האחוז הוא שלכם: שימו מספר שנראה לכם סביר.</p>
+<label for="n">כמה אנשים בצוות?</label><input id="n" type="number" min="1" value="5">
+<label for="h">כמה שעות בשבוע כל אחד מקדיש למיילים, סיכומים, דוחות והצעות מחיר?</label><input id="h" type="number" min="0" value="6">
+<label for="p">כמה אחוז מזה AI יכול לקצר, לדעתכם?</label><input id="p" type="number" min="0" max="100" value="30">
+<div class="out" aria-live="polite">בערך <span class="big" id="r">0</span> שעות בחודש שהצוות מקבל בחזרה.</div>
+<p><small>זו הערכה בלבד, לפי המספרים שהזנתם. בסדנה בודקים את זה על המשימות האמיתיות של הצוות.</small></p>
+<h2>מה עושים עם התוצאה</h2>
+<p>הטמעת AI בארגון מתחילה במשימה אחת שחוזרת כל שבוע. בסדנת AI לארגונים של בינה פשוטה הצוות לומד Claude (קלוד) בעברית פשוטה, על החומרים שלו, ויוצא עם משהו שעובד באותו יום.</p>
+<a class="btn" href="https://binapshuta.com/">סדנת AI לעסקים, אצלכם במשרד</a>
+<p><a href="https://binapshuta.com/private">הדרכת AI למנהלים, שיעורים פרטיים</a> · <a href="https://binapshuta.com/automation">אוטומציות AI לעסק</a> · וואטסאפ 054-7615678</p>
+<script>
+const f=()=>{const n=+document.getElementById('n').value||0,h=+document.getElementById('h').value||0,p=Math.min(100,Math.max(0,+document.getElementById('p').value||0));document.getElementById('r').textContent=Math.round(n*h*4.3*p/100);};
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',f));f();
+</script>
+</body></html>
